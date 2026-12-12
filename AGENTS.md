@@ -1,9 +1,5 @@
 # OSRI website publishing
 
-The website is built from the public OSRI hub. Read that repository's instructions before changing its content or site builder.
+Edit research content and the site builder in the OSRI hub under its instructions. This checkout owns the Pages workflow. Use its built-in GitHub permissions. Keep credentials out of files.
 
-- Keep research guides, catalogs, and records in `Open-Source-Research-Initiative/osri`.
-- This repository owns the GitHub Pages publishing workflow. Do not copy editable research content here.
-- Check the generated site before deployment. Preserve source references, translation status, and the recorded scope of activity counts.
-- Keep credentials out of files. The workflow uses GitHub's built-in token and Pages identity permissions.
-- Publish authorized changes through a pull request. Do not claim human review when only agent checks occurred.
+For authorized publication, use a PR. Inspect source links, translation status and activity counts in the output. Distinguish automated checks from completed human review.
